@@ -1,4 +1,4 @@
-# Hi there, I'm Pranitha Pothireddy! 👋
+# Hi there, I'm Pranitha Pothireddy! 
 
 ### Java Developer | Software Development Enthusiast
 
@@ -8,17 +8,17 @@ I'm passionate about improving my programming skills and applying my knowledge t
 
 ---
 
-### 👩‍💻 About Me
+###  About Me
 
-- 🎓 B.Tech graduate in Electronics and Communication Engineering.
-- 💻 Interested in Java Development and Software Engineering.
-- 🌱 Currently strengthening my skills in Java, Data Structures & Algorithms, and SQL.
-- 🧠 Interested in problem-solving and developing efficient solutions.
-- 🚀 Always eager to learn new technologies and explore new opportunities.
+- B.Tech graduate in Electronics and Communication Engineering.
+- Interested in Java Development and Software Engineering.
+- Currently strengthening my skills in Java, Data Structures & Algorithms, and SQL.
+- Interested in problem-solving and developing efficient solutions.
+- Always eager to learn new technologies and explore new opportunities.
 
 ---
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 **Programming Languages**
 - Java
@@ -45,7 +45,7 @@ I'm passionate about improving my programming skills and applying my knowledge t
 
 ---
 
-### 📂 Projects
+###  Projects
 
 **1. Employee Management System**
 - Developed a Java-based application to manage employee records.
@@ -65,7 +65,7 @@ I'm passionate about improving my programming skills and applying my knowledge t
 
 ---
 
-### 📜 Certifications
+###  Certifications
 
 - Java Training – Spoken Tutorial, IIT Bombay
 - Digital Skills Readiness Program – Java, Wipro TalentNext
@@ -74,7 +74,7 @@ I'm passionate about improving my programming skills and applying my knowledge t
 
 ---
 
-### 🎓 Education
+###  Education
 
 **Bachelor of Technology – Electronics and Communication Engineering**  
 CMR Engineering College, Hyderabad (2022–2026)
@@ -87,11 +87,11 @@ Sri Vivekananda High School, Simhadripuram (2020)
 
 ---
 
-### 🤝 Connect With Me
+###  Connect With Me
 
-- 📧 Email: pranithareddy940@gmail.com
-- 💼 LinkedIn: [Pranitha Pothireddy](https://www.linkedin.com/in/pranitha-pothireddy)
+- Email: pranithareddy940@gmail.com
+- LinkedIn: [Pranitha Pothireddy](https://www.linkedin.com/in/pranitha-pothireddy)
 
 ---
 
-⭐ *Interested in learning, building, and growing as a software developer!*
+ *Interested in learning, building, and growing as a software developer!*
